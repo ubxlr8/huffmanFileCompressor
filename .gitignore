@@ -1,0 +1,9 @@
+/build/
+cmake-build-*/
+.vscode/
+.idea/
+*.huf
+*.o
+*.obj
+*.exe
+.DS_Store
